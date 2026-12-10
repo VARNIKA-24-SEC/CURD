@@ -126,7 +126,8 @@ urlpatterns = [
 ]
 
 ## OUTPUT:
-![alt text](<Screenshot 2026-12-10 224906.png>)
+<img width="1917" height="1020" alt="Screenshot 2026-12-10 224906" src="https://github.com/user-attachments/assets/45c67998-d765-4e11-bdd9-0506ca1283bd" />
+
 
 ## RESULT:
 A responsive and visually appealing CAMU Schedule web page using Bootstrap is designed successfully.
